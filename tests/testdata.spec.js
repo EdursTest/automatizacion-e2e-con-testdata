@@ -2,7 +2,7 @@ const { test, expect } = require('@playwright/test');
 
 test.use({
   launchOptions: {
-    slowMo: 1000,
+    slowMo: 500,
   }
 });
 
